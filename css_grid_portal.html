@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Portal Layout - CSS Grid</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+        }
+        .container {
+            display: grid;
+            grid-template-areas:
+                "header header"
+                "sidebar main"
+                "footer footer";
+            grid-template-columns: 250px 1fr;
+            grid-template-rows: 80px 1fr 60px;
+            height: 100vh;
+        }
+        header {
+            grid-area: header;
+            background: #4CAF50;
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 24px;
+        }
+        nav {
+            grid-area: sidebar;
+            background: #f4f4f4;
+            padding: 20px;
+        }
+        main {
+            grid-area: main;
+            padding: 20px;
+        }
+        footer {
+            grid-area: footer;
+            background: #333;
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        ul {
+            list-style: none;
+            padding: 0;
+        }
+        li {
+            margin: 10px 0;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>Portal Header</header>
+        <nav>
+            <h3>Menu</h3>
+            <ul>
+                <li>Home</li>
+                <li>Profile</li>
+                <li>Settings</li>
+                <li>Logout</li>
+            </ul>
+        </nav>
+        <main>
+            <h2>Welcome</h2>
+            <p>This is a structured portal layout using CSS Grid.</p>
+        </main>
+        <footer>Footer © 2026</footer>
+    </div>
+</body>
+</html>
